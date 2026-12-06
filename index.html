@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#160d12">
+  <title>Para mi niña hermosa ❤️</title>
+  <style>
+    :root {
+      --bg: #160d12;
+      --panel: #24151d;
+      --rose: #e9a0b2;
+      --cream: #fff0e8;
+      --muted: #cbb6bd;
+      --gold: #d9b77e;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; color: var(--cream);
+      background: radial-gradient(ellipse at top, #482332 0%, var(--bg) 55%);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.7;
+    }
+    button { font: inherit; }
+    .wrap { width: min(920px, 92%); margin: auto; }
+    .hero {
+      min-height: 100svh; display: grid; place-items: center; text-align: center;
+      padding: 70px 18px; position: relative; overflow: hidden;
+      background: linear-gradient(#160d1266, #160d12d9),
+        url("fotos/portada.jpg") center/cover;
+    }
+    .hero::before {
+      content: "♡"; position: absolute; font-size: 22rem; color: #e9a0b20d;
+      top: 5%; left: 50%; transform: translateX(-50%);
+    }
+    .hero-content { position: relative; max-width: 720px; }
+    .eyebrow { color: var(--gold); letter-spacing: .22em; text-transform: uppercase; font:  .75rem Arial, sans-serif; }
+    h1 { font-size: clamp(2.7rem, 9vw, 5.7rem); line-height: 1.05; margin: 18px 0; color: var(--rose); font-weight: normal; }
+    h2 { color: var(--rose); font-size: clamp(1.8rem, 5vw, 2.6rem); font-weight: normal; text-align: center; }
+    .hero p { color: #f8e5e6; font-size: 1.15rem; }
+    .button {
+      display: inline-block; border: 1px solid var(--rose); border-radius: 999px;
+      color: var(--cream); background: #e9a0b21c; padding: 12px 23px;
+      cursor: pointer; text-decoration: none; transition: .25s;
+    }
+    .button:hover { background: #e9a0b244; transform: translateY(-2px); }
+    section { padding: 72px 0; }
+    .intro { text-align: center; color: var(--muted); max-width: 680px; margin: 0 auto; }
+    .music-card, .letter, .counter-card, .memory-card {
+      background: linear-gradient(145deg, #2b1922, #1d1118);
+      border: 1px solid #e9a0b233; border-radius: 22px; padding: 25px;
+      box-shadow: 0 15px 45px #0003;
+    }
+    .music-card { max-width: 580px; margin: 25px auto 0; text-align: center; }
+    .music-title { color: var(--gold); font-size: 1.2rem; }
+    .hint { color: var(--muted); font: .85rem Arial, sans-serif; }
+    .gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 28px; }
+    .gallery figure { margin: 0; overflow: hidden; border-radius: 16px; background: var(--panel); border: 1px solid #e9a0b222; }
+    .gallery img { display: block; width: 100%; aspect-ratio: 4/5; object-fit: cover; transition: transform .5s; }
+    .gallery figure:hover img { transform: scale(1.04); }
+    figcaption { padding: 10px 12px; color: var(--muted); font-size: .95rem; }
+    .videos { display: grid; grid-template-columns: 1fr; gap: 18px; margin-top: 28px; }
+    video { width: 100%; border-radius: 16px; background: #080608; }
+    .letter { max-width: 740px; margin: 28px auto 0; padding: clamp(22px, 5vw, 44px); }
+    .letter p { color: #f2dfe2; }
+    .signature { color: var(--rose); font-style: italic; text-align: right; margin-top: 28px; }
+    .counter-card { text-align: center; max-width: 620px; margin: 28px auto 0; }
+    #days { font-size: clamp(2.8rem, 10vw, 5rem); color: var(--gold); line-height: 1.2; }
+    .final { min-height: 65vh; display: grid; place-items: center; text-align: center; }
+    #surprise { opacity: 0; transform: translateY(25px); transition: opacity 1.2s, transform 1.2s; }
+    #surprise.show { opacity: 1; transform: translateY(0); }
+    #surprise h2 { font-size: clamp(2rem, 7vw, 3.6rem); }
+    .heart { color: #f18ba5; font-size: 2rem; animation: beat 1.4s infinite; display: inline-block; }
+    @keyframes beat { 50% { transform: scale(1.25); } }
+    footer { text-align: center; padding: 25px 12px 45px; color: #a99099; font-size: .9rem; }
+    @media (min-width: 650px) {
+      .gallery { grid-template-columns: repeat(3, 1fr); }
+      .videos { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 420px) {
+      .gallery { gap: 9px; }
+      .gallery figcaption { font-size: .82rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content wrap">
+      <div class="eyebrow">Un pequeño regalo para alguien especial</div>
+      <h1>Para mi niña hermosa</h1>
+      <p>Hay personas que llegan a nuestra vida y, sin darse cuenta, se convierten en recuerdos que queremos guardar para siempre.</p>
+      <a class="button" href="#historia">Descubre nuestra historia ♡</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="musica">
+      <div class="wrap">
+        <h2>Una canción para ti</h2>
+        <p class="intro">Hay canciones que nos hacen recordar momentos, lugares y personas. Esta es para acompañar este pequeño detalle.</p>
+        <div class="music-card">
+          <div class="heart">♡</div>
+          <div class="music-title">Sparks — Coldplay</div>
+          <p class="hint">Presiona para escuchar la canción mientras recorres la página.</p>
+          <!-- Coloca tu archivo de audio en la carpeta musica y nómbralo sparks.mp3.
+               Usa una copia que tengas derecho a utilizar. Los navegadores requieren
+               que la persona pulse el botón para iniciar el audio. -->
+          <audio id="song" loop preload="none">
+            <source src="musica/sparks.mp3" type="audio/mpeg">
+            Tu navegador no puede reproducir este audio.
+          </audio>
+          <button class="button" id="playBtn" type="button">▶ Reproducir música</button>
+          <p class="hint" id="audioStatus" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="historia">
+      <div class="wrap">
+        <h2>Nuestros recuerdos</h2>
+        <p class="intro">Cada fotografía guarda un instante. Aquí puedes poner esos momentos que, por pequeños que parezcan, significan muchísimo.</p>
+        <div class="gallery">
+          <!-- Cambia foto1.jpg, foto2.jpg... por los nombres de tus fotografías. -->
+          <figure><img src="fotos/foto1.jpg" alt="Un recuerdo juntos"><figcaption>Un momento que guardo con cariño ♡</figcaption></figure>
+          <figure><img src="fotos/foto2.jpg" alt="Un recuerdo especial"><figcaption>De esos días que no se olvidan</figcaption></figure>
+          <figure><img src="fotos/foto3.jpg" alt="Una sonrisa especial"><figcaption>Tu sonrisa, uno de mis recuerdos favoritos</figcaption></figure>
+          <figure><img src="fotos/foto4.jpg" alt="Un día juntos"><figcaption>Gracias por este instante</figcaption></figure>
+          <figure><img src="fotos/foto5.jpg" alt="Un momento bonito"><figcaption>Un recuerdo más para atesorar</figcaption></figure>
+          <figure><img src="fotos/foto6.jpg" alt="Una memoria querida"><figcaption>Siempre habrá algo bonito que recordar</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="videos">
+      <div class="wrap">
+        <h2>Momentos en movimiento</h2>
+        <p class="intro">Porque hay recuerdos que merecen volver a vivirse, aunque sea por unos segundos.</p>
+        <div class="videos">
+          <!-- Coloca tus videos en la carpeta videos y cambia los nombres aquí. -->
+          <video controls playsinline preload="metadata">
+            <source src="videos/recuerdo1.mp4" type="video/mp4">
+            Tu navegador no puede reproducir este video.
+          </video>
+          <video controls playsinline preload="metadata">
+            <source src="videos/recuerdo2.mp4" type="video/mp4">
+            Tu navegador no puede reproducir este video.
+          </video>
+        </div>
+        <p class="hint" style="text-align:center">Puedes agregar más etiquetas video copiando uno de los bloques.</p>
+      </div>
+    </section>
+
+    <section id="carta">
+      <div class="wrap">
+        <h2>Unas palabras desde mi corazón</h2>
+        <article class="letter">
+          <p>Mi niña hermosa:</p>
+          <p>Quería regalarte algo diferente, algo que pudieras guardar y visitar cuando quisieras recordar lo bonito que hemos vivido.</p>
+          <p>Desde que te conocí, el 17 de febrero de 2026, has formado parte de momentos que llevo conmigo. A veces la vida pasa demasiado rápido y no siempre encontramos las palabras para expresar lo que alguien significa para nosotros.</p>
+          <p>Hoy quiero darte las gracias por cada sonrisa, cada conversación, cada instante compartido y por todos esos pequeños detalles que hicieron especiales nuestros días. Incluso los recuerdos más sencillos tienen un lugar importante en mi corazón.</p>
+          <p>No sé qué caminos nos tenga preparados la vida, pero sí sé que agradezco haberte conocido. Deseo de corazón que la vida te regale motivos para sonreír, personas que te valoren y momentos tan bonitos como los que alguna vez compartimos.</p>
+          <p>Esta página es una pequeña forma de decirte que lo vivido fue importante para mí y que siempre voy a guardar con cariño nuestra historia.</p>
+          <p class="signature">Tu niño que te amo hasta el último momento ❤️</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="fecha">
+      <div class="wrap">
+        <h2>Desde aquel día...</h2>
+        <p class="intro">El día en que comenzó esta historia que hoy recuerdo con tanto cariño.</p>
+        <div class="counter-card">
+          <div id="days">—</div>
+          <div>días desde el 17 de febrero de 2026</div>
+          <p class="hint" id="sinceText"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="final">
+      <div class="wrap" id="surprise">
+        <div class="heart">♡</div>
+        <div class="eyebrow">Antes de que te vayas...</div>
+        <h2>Una última cosita para ti</h2>
+        <p style="font-size:1.2rem; max-width:650px; margin: 0 auto;">
+          Siempre tendrás un lugar muy especial en mi corazón. ❤️
+        </p>
+        <p class="signature">Con cariño, tu niño.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>Hecho con cariño, para mi niña hermosa <span class="heart">♡</span></footer>
+
+  <script>
+    // Música: los celulares normalmente exigen un toque para iniciar el audio.
+    const song = document.getElementById("song");
+    const playBtn = document.getElementById("playBtn");
+    const audioStatus = document.getElementById("audioStatus");
+
+    playBtn.addEventListener("click", async () => {
+      if (song.paused) {
+        try {
+          await song.play();
+          playBtn.textContent = "❚❚ Pausar música";
+          audioStatus.textContent = "Reproduciendo para ti ♡";
+        } catch (error) {
+          audioStatus.textContent = "No se pudo reproducir. Revisa que exista musica/sparks.mp3.";
+        }
+      } else {
+        song.pause();
+        playBtn.textContent = "▶ Reproducir música";
+        audioStatus.textContent = "Música pausada";
+      }
+    });
+
+    // Contador desde el 17 de febrero de 2026.
+    const startDate = new Date(2026, 1, 17); // Los meses empiezan en 0: 1 = febrero.
+    const today = new Date();
+    const todayAtMidnight = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+    const difference = Math.floor((todayAtMidnight - startDate) / 86400000);
+    document.getElementById("days").textContent =
+      difference >= 0 ? difference.toLocaleString("es-MX") : "Próximamente";
+    document.getElementById("sinceText").textContent =
+      difference >= 0 ? "Un día a la vez, un recuerdo a la vez. ♡" : "Esta fecha todavía no llega.";
+
+    // La sorpresa aparece cuando se alcanza la sección final.
+    const surprise = document.getElementById("surprise");
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          surprise.classList.add("show");
+          observer.disconnect();
+        }
+      });
+    }, { threshold: 0.35 });
+    observer.observe(surprise);
+  </script>
+</body>
+</html>
